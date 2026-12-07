@@ -56,13 +56,30 @@ External resistance from drilling or fastening is represented by a disturbance t
 
 I approximated the controller, motor, and gearbox as a single torque-producing subsystem. The clutch is modeled as a signed torque saturation, and the chuck is represented using equivalent rotational inertia and viscous damping.
 
-```text
-Motor/gearbox torque: τ_m = η N K_m S x(t)
-Clutch torque:         τ_c = S min(η N K_m x(t), τ_max)
-Rotational dynamics:  J dω/dt = τ_c − τ_d − bω
-```
+**Motor/Gearbox Torque**
 
-Here, `x(t)` is normalized trigger displacement, `S` is +1 for forward or −1 for reverse, `τ_max` is the clutch torque limit, `N` is the gear reduction ratio, `η` is gearbox efficiency, `K_m` is an effective motor torque gain, `J` is equivalent inertia, `b` is damping, and `τ_d` is the signed disturbance torque.
+τ<sub>m</sub>(t) = ηNK<sub>m</sub>Sx(t)
+
+**Clutch Torque**
+
+τ<sub>c</sub>(t) = S min(ηNK<sub>m</sub>x(t), τ<sub>max</sub>)
+
+**Rotational Dynamics**
+
+J(dω/dt) = τ<sub>c</sub> − τ<sub>d</sub> − bω
+
+Where:
+
+- x(t): Normalized trigger displacement
+- S: Forward/reverse direction (+1 or −1)
+- τ<sub>max</sub>: Clutch torque limit
+- N: Gear reduction ratio
+- η: Gearbox efficiency
+- K<sub>m</sub>: Effective motor torque gain
+- J: Equivalent rotational inertia
+- b: Rotational damping coefficient
+- τ<sub>d</sub>: Disturbance torque
+- ω: Output angular velocity
 
 ### Transfer Functions
 
