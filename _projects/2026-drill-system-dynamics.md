@@ -2,7 +2,7 @@
 layout: project
 title: "System Dynamics of a Ryobi Drill"
 date: 2026-12-07
-image: /assets/images/drill-system-dynamics/drill.jpg
+image: /assets/images/drill.jpg
 permalink: /projects/drill-system-dynamics/
 description: "Disassembly, open-loop modeling, and dynamic analysis of a corded drill for MAE 3260."
 ---
