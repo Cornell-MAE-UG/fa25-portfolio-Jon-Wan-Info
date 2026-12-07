@@ -15,8 +15,8 @@ description: "Disassembly, open-loop modeling, and dynamic analysis of a corded 
 
 For our final System Dynamics group project, we disassembled and analyzed a Ryobi D45CK corded drill to understand how its electrical and mechanical components work together. We selected the drill because it is a tool we frequently use on engineering project teams and wanted to better understand how its control inputs affect the output speed and torque.
 
-![Ryobi drill before disassembly]({{ '/assets/images/drill-system-dynamics/drill.jpg' | relative_url }})
-![Drill with its housing removed]({{ '/assets/images/drill-system-dynamics/disassembled.jpg' | relative_url }})
+![Ryobi drill before disassembly]({{ '/assets/images/drill.jpg' | relative_url }})
+![Drill with its housing removed]({{ '/assets/images/disassembled.jpg' | relative_url }})
 
 *The drill before and after removal of the outer housing.*
 
@@ -40,7 +40,7 @@ The drill has three user-controlled inputs:
 
 External resistance from drilling or fastening is represented by a disturbance torque. The output is the angular velocity of the chuck. The drill is modeled as an open-loop system because it does not actively measure chuck speed and adjust its motor command to maintain a reference speed.
 
-![Open-loop drill system block diagram]({{ '/assets/images/drill-system-dynamics/block-diagram.png' | relative_url }})
+![Open-loop drill system block diagram]({{ '/assets/images/block-diagram.png' | relative_url }})
 
 *Open-loop block diagram showing the control inputs, disturbance torque, and output angular velocity.*
 
@@ -60,9 +60,9 @@ Here, `x(t)` is normalized trigger displacement, `S` is +1 for forward or −1 f
 
 For a fixed direction, an engaged unsaturated clutch, and zero initial conditions, the simplified model becomes linear. I applied the Laplace transform to determine the response to trigger displacement and disturbance torque separately.
 
-![Trigger-to-speed transfer function]({{ '/assets/images/drill-system-dynamics/trigger-transfer-function.png' | relative_url }})
+![Trigger-to-speed transfer function]({{ '/assets/images/trigger-transfer-function.png' | relative_url }})
 
-![Disturbance-to-speed transfer function]({{ '/assets/images/drill-system-dynamics/disturbance-transfer-function.png' | relative_url }})
+![Disturbance-to-speed transfer function]({{ '/assets/images/disturbance-transfer-function.png' | relative_url }})
 
 Both transfer functions share the pole `s = −b/J` and mechanical time constant `J/b`. The negative disturbance gain explains how an opposing load reduces the chuck speed. The model predicts a stable first-order mechanical response for positive inertia and damping; electrical dynamics are neglected in this approximation.
 
@@ -70,7 +70,7 @@ Both transfer functions share the pole `s = −b/J` and mechanical time constant
 
 Setting angular acceleration equal to zero gives the steady-state speed for constant inputs and an unsaturated clutch.
 
-![Steady-state angular velocity equation]({{ '/assets/images/drill-system-dynamics/steady-state.png' | relative_url }})
+![Steady-state angular velocity equation]({{ '/assets/images/steady-state.png' | relative_url }})
 
 The result shows how trigger displacement and disturbance torque influence the final speed. An increased opposing load reduces the speed, while the clutch limits the torque available to overcome that load. Once the clutch slips, the linear transfer function is no longer applicable.
 
@@ -78,7 +78,7 @@ The result shows how trigger displacement and disturbance torque influence the f
 
 Our group also investigated direction reversal and the adjustable clutch using simulations. The clutch was represented as a mechanical saturation nonlinearity, rather than an active feedback loop. The more detailed electromechanical model was linearized to examine its poles and stability at different loading conditions.
 
-![Simulated torque and speed at different clutch settings]({{ '/assets/images/drill-system-dynamics/clutch-simulation.png' | relative_url }})
+![Simulated torque and speed at different clutch settings]({{ '/assets/images/clutch-simulation.png' | relative_url }})
 
 *Team simulation comparing the effects of different clutch settings and drill mode.*
 
