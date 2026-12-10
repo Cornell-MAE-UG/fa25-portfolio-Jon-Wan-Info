@@ -116,9 +116,3 @@ I would review the CAD and drawings with machinists, toolmakers, and quality eng
 
 Mechanical design projects draw on specialties that one engineer cannot master all at once, and both manufacturing methods and analysis tools change over time. I would take on work outside my strongest areas, ask specialists to review unfamiliar decisions, and keep notes on assumptions that testing confirms or overturns. That would help me carry what I learn into the next design.
 
-## Source material
-
-- MAE 3270 · Last HW, Design Project · §§2–5
-- Materials Final Project Images · CAD and ANSYS screenshots
-- finalmaterials.m · Material inputs and analytical model
-- Final Materials Portfolio Writeup · Reflection notes
