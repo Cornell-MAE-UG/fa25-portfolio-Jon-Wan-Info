@@ -99,17 +99,17 @@ The improved design meets the deflection and yield targets in the FEM assessment
 
 **6. Weight, material cost, and environmental factors**
 
-The solid in improvedWrench7.stp has a volume of 5.894 in³, giving an estimated weight of 1.68 lb at 0.285 lb/in³. At $0.889/lb, the estimated raw material cost is $1.49 before stock waste, machining, and heat treatment. The straight-handle estimate in the MATLAB script is 1.60 lb and $1.43. The material record used in the script lists the steel as recyclable, its freshwater corrosion resistance as acceptable, and its machining speed as 42 surface ft/min.
+Our finalized wrench has a volume of 5.894 in³, giving an estimated weight of 1.68 lb at 0.285 lb/in³. At $0.889/lb, the estimated raw material cost is $1.49 The straight-handle estimate in the MATLAB script is 1.60 lb and $1.43. The material record lists the steel as recyclable, its freshwater corrosion resistance as acceptable, and its machining speed as 42 surface ft/min.
 
 ### 5.2.2 Reflection
 
 **1. What other factors would you consider before manufacturing and selling it?**
 
-I would compare stock availability, machining time, and heat-treatment cost at the expected production volume. I would also look at coolant and coating waste, worker exposure during manufacturing, and whether the tool could be repaired or recycled. For the user, I would check grip comfort, rounded edges, scale readability, corrosion protection, and what happens if the wrench is overloaded.
+I would compare machining time, true fatigue life, and heat-treatment cost before ramping production. For the user, I would check grip comfort, rounded edges, scale readability, corrosion protection, and what happens if the wrench is overloaded.
 
 **2. What would you need to learn to fully design, cost, and manufacture it?**
 
-I would start by defining the intended users, required torque accuracy, duty cycle, and exposure to water or dirt. I would then need to learn how to specify drive and indicator tolerances, select a manufacturing and heat-treatment sequence, and build a cost estimate from stock, labor, tooling, and inspection. I would also plan calibration, proof-load, and fatigue tests for the finished wrench.
+I would start by defining the intended users, required torque accuracy, duty cycle, and environmental factors. From there, you can get a better grasp into what heat treatments, geometry, and resolution you would need. I would then specify a manufacturing method and manufacturer. From there, I can build a cost estimate from stock, labor, tooling, and inspection. I would also plan calibration, proof-load, and fatigue tests for the finished wrench.
 
 **3. Where would you find the knowledge and skills you need?**
 
@@ -117,5 +117,4 @@ I would review the CAD and drawings with machinists, toolmakers, and quality eng
 
 **4. Why does lifelong learning matter, and how would you practice it?**
 
-Mechanical design projects draw on specialties that one engineer cannot master all at once, and both manufacturing methods and analysis tools change over time. I would take on work outside my strongest areas, ask specialists to review unfamiliar decisions, and keep notes on assumptions that testing confirms or overturns. That would help me carry what I learn into the next design.
-
+Life Long learning is important because without learning you don't improve and enrich your life. In the realm of engineering, I think that I will practice lifelong learning by trying to switch companies every couple of years so that I can get a good grasp of a variety of different products, services, design conditions, and even different fields of engineering. In terms of generally, I will continue to put myself into challenging situations whether it be entering writing contests, rock climbing competitions, or even simply reading X books in Y amount of time. Challenges are the main way people grow and learn.
