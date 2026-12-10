@@ -28,7 +28,10 @@ Using I = bh³/12 = 0.003797 in⁴ and c = h/2 = 0.225 in, the maximum nominal b
 
 The ANSYS baseline plot gives a maximum principal stress of 258.59 MPa (37.51 ksi). It occurs near the drive-to-handle transition.
 
-**Baseline FEM load-point deflection:** Pending.
+**Baseline FEM load-point deflection:** 
+
+<img width="848" height="386" alt="image" src="https://github.com/user-attachments/assets/fdf4bccf-af95-45c9-af56-78a02d49a6d8" />
+
 
 <!-- Add the original model’s lateral deformation at the load application point in inches, then complete the displacement comparison below. -->
 
